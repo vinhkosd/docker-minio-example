@@ -1,0 +1,6 @@
+#node modules
+node_modules/
+package-lock.json
+#minio data on docker
+minio-data/
+minio-config/
